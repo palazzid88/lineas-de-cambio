@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- TÍTULO Y SEO -->
+  <title>Nombre de la Consteladora - Terapias Sistémicas</title>
+  <meta name="description" content="Constelaciones familiares, talleres de sanación y acompañamiento para liberar patrones y recuperar tu paz interior." />
+  <meta name="keywords" content="constelaciones familiares, sanación, terapia sistémica, espiritualidad, talleres, bienestar emocional" />
+
+  <!-- FAVICON -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/logo.png">
+
+  <!-- TAILWIND -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+  <!-- TIPOGRAFÍAS -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+    h1, h2, h3 {
+      font-family: 'Great Vibes', cursive;
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-b from-purple-50 to-green-50 text-gray-800">
+
+<!-- Navbar -->
+<header class="bg-white shadow sticky top-0 z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center px-4 py-4">
+    <a href="#" class="flex items-center space-x-3">
+      <img src="./images/logo.png" alt="Logo" class="w-14 h-14 rounded-full">
+      <p class="text-lg font-semibold text-purple-800">Nombre Consteladora</p>
+    </a>
+    <nav class="hidden md:flex space-x-6 text-purple-700">
+      <a href="#sanacion" class="hover:text-green-600">Sanación</a>
+      <a href="#testimonios" class="hover:text-green-600">Testimonios</a>
+      <a href="#talleres" class="hover:text-green-600">Talleres</a>
+      <a href="#sobre-mi" class="hover:text-green-600">Sobre mí</a>
+      <a href="#contacto" class="hover:text-green-600">Contacto</a>
+    </nav>
+    <button class="md:hidden text-purple-700" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">☰</button>
+  </div>
+  <div id="mobile-menu" class="hidden md:hidden px-4 pb-4">
+    <a href="#sanacion" class="block py-2 text-purple-700">Sanación</a>
+    <a href="#testimonios" class="block py-2 text-purple-700">Testimonios</a>
+    <a href="#talleres" class="block py-2 text-purple-700">Talleres</a>
+    <a href="#sobre-mi" class="block py-2 text-purple-700">Sobre mí</a>
+    <a href="#contacto" class="block py-2 text-purple-700">Contacto</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="relative text-center py-24 px-4 bg-cover bg-center" style="background-image: url('./images/hero-bg.jpg');">
+  <div class="absolute inset-0 bg-purple-900 opacity-40"></div>
+  <div class="relative z-10">
+    <h1 class="text-5xl md:text-6xl text-white mb-4">Sanar es volver a tu esencia</h1>
+    <p class="text-xl md:text-2xl text-green-100 max-w-2xl mx-auto mb-8">
+      Conecta con tu linaje, libera bloqueos y abre espacio para el amor y la abundancia.
+    </p>
+    <a href="#contacto" class="bg-green-500 hover:bg-green-600 text-white py-3 px-8 rounded-xl text-lg shadow-lg transition">
+      Reservar sesión
+    </a>
+  </div>
+</section>
+
+<!-- Sanación -->
+<section id="sanacion" class="py-16 px-4 bg-purple-50" data-aos="fade-up">
+  <div class="max-w-5xl mx-auto text-center">
+    <h2 class="text-4xl text-purple-800 mb-8">¿Qué podés sanar?</h2>
+    <div class="grid md:grid-cols-3 gap-8 text-left">
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="text-xl font-semibold text-green-700">Relaciones familiares</h3>
+        <p class="mt-2 text-gray-700">Armonizá vínculos con tu familia desde un enfoque sistémico.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="text-xl font-semibold text-green-700">Patrones repetitivos</h3>
+        <p class="mt-2 text-gray-700">Soltá ciclos de dolor, fracaso o soledad que se repiten.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="text-xl font-semibold text-green-700">Cargas emocionales</h3>
+        <p class="mt-2 text-gray-700">Liberate de emociones heredadas que bloquean tu presente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonios -->
+<section id="testimonios" class="py-16 px-4 bg-white" data-aos="fade-up">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-4xl text-purple-800 mb-12">Experiencias reales</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <blockquote class="bg-purple-100 p-6 rounded-xl shadow">
+        <p class="italic">“Después de mi primera constelación sentí un alivio profundo. Pude soltar una carga que llevaba años.”</p>
+        <footer class="mt-4 text-right font-semibold text-green-700">— Mariana</footer>
+      </blockquote>
+      <blockquote class="bg-purple-100 p-6 rounded-xl shadow">
+        <p class="italic">“Me permitió reconciliarme con mi historia familiar y abrirme a relaciones más sanas.”</p>
+        <footer class="mt-4 text-right font-semibold text-green-700">— Javier</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- Talleres -->
+<section id="talleres" class="py-16 px-4 bg-green-50" data-aos="fade-up">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="text-4xl text-purple-800 mb-8">Talleres y encuentros</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="text-xl text-green-700 font-semibold">Sesiones individuales</h3>
+        <p class="mt-2 text-gray-700">Acompañamiento 1 a 1 para trabajar en profundidad tu proceso.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="text-xl text-green-700 font-semibold">Talleres grupales</h3>
+        <p class="mt-2 text-gray-700">La energía del grupo potencia la sanación personal.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="text-xl text-green-700 font-semibold">Formación</h3>
+        <p class="mt-2 text-gray-700">Para quienes desean formarse y acompañar a otros en este camino.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sobre mí -->
+<section id="sobre-mi" class="py-16 px-4 bg-white" data-aos="fade-up">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+    <img src="./images/terapeuta.jpg" alt="Foto de la consteladora" class="rounded-full w-72 h-72 object-cover mx-auto md:mx-0 shadow-lg">
+    <div>
+      <h2 class="text-4xl text-purple-800 mb-4">Sobre mí</h2>
+      <p class="text-gray-700 mb-4">
+        Soy <strong>Nombre de la Consteladora</strong>, acompaño procesos de sanación desde el enfoque sistémico y las constelaciones familiares. 
+        Mi propósito es ayudarte a liberar cargas que no te corresponden y guiarte hacia una vida más plena y consciente.
+      </p>
+      <a href="./cv.pdf" download class="bg-purple-600 hover:bg-purple-700 text-white py-3 px-6 rounded-xl transition inline-block">📄 Descargar CV</a>
+    </div>
+  </div>
+</section>
+
+<!-- Contacto -->
+<section id="contacto" class="py-16 px-4 bg-purple-50">
+  <div class="max-w-xl mx-auto">
+    <h2 class="text-4xl text-purple-800 mb-6 text-center">Contacto</h2>
+    <form action="#" method="POST" class="space-y-4">
+      <input type="text" name="nombre" placeholder="Tu nombre" required class="w-full border border-purple-300 p-3 rounded" />
+      <input type="email" name="email" placeholder="Tu correo electrónico" required class="w-full border border-purple-300 p-3 rounded" />
+      <textarea name="mensaje" rows="5" placeholder="Escribí tu consulta" class="w-full border border-purple-300 p-3 rounded"></textarea>
+      <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white py-3 rounded-xl transition">Enviar mensaje</button>
+    </form>
+    <div class="text-center mt-6">
+      <a href="https://wa.me/5491111111111" target="_blank" class="bg-purple-600 hover:bg-purple-700 text-white py-3 px-6 rounded-xl">WhatsApp directo</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-8 bg-green-100 text-center text-gray-700">
+  <p>© 2025 Nombre Consteladora - Todos los derechos reservados</p>
+</footer>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: false,
+    mirror: true,
+  });
+</script>
+
+</body>
+</html>
